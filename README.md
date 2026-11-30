@@ -29,7 +29,7 @@ Import once from your global stylesheet:
 Add `dark` to the document root (or a container) to switch themes:
 
 ```html
-<html class="dark">
+<html class="dark"></html>
 ```
 
 ## Tailwind CSS v3 preset
@@ -44,11 +44,3 @@ export default {
 ```
 
 Use utilities such as `bg-primary`, `text-muted-foreground`, `rounded-lg`, and `shadow-oraizive-md`.
-
-## Publish
-
-Create an empty `oraizive-theme` repository on GitHub, add it as this directory's `origin`, push `main`, run `npm login`, then run:
-
-```bash
-npm publish --access public
-```
