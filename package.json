@@ -1,0 +1,26 @@
+{
+  "name": "@oraizivedotcom/theme",
+  "version": "0.1.0",
+  "description": "The reusable Oraizive design tokens and Tailwind preset.",
+  "license": "MIT",
+  "keywords": ["oraizive", "design-tokens", "css", "tailwind", "theme"],
+  "files": ["dist", "README.md", "LICENSE"],
+  "exports": {
+    ".": "./dist/tokens.css",
+    "./tokens.css": "./dist/tokens.css",
+    "./tailwind-preset": "./dist/tailwind-preset.js"
+  },
+  "style": "./dist/tokens.css",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
+    "pack:check": "npm pack --dry-run"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.0.0 || ^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "tailwindcss": { "optional": true }
+  },
+  "publishConfig": { "access": "public" }
+}
